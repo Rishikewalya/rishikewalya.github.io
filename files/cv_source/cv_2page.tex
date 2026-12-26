@@ -1,0 +1,296 @@
+%-------------------------------------------------------------------------------
+% Academic CV — Rishi Kewalya (TWO PAGES — for Master's / research applications)
+% Style: sans-serif variant of the sb2nov / "Jake's Resume" Overleaf template.
+% Compile on Overleaf with pdfLaTeX, or locally: tectonic cv_2page.tex
+%
+% Lines marked "TODO" need your input (links, author lists, venues).
+%-------------------------------------------------------------------------------
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{lastpage}
+
+%----------LINKS (edit these) ----------
+\newcommand{\linkedinurl}{https://www.linkedin.com/in/rishikewalya/}
+\newcommand{\portfoliourl}{https://rishikewalya.github.io/}
+\newcommand{\scholarurl}{https://scholar.google.com/}        % TODO: your Scholar profile URL
+\newcommand{\pubAurl}{https://ieeexplore.ieee.org/}          % TODO: Diabetic Retinopathy paper
+\newcommand{\pubBurl}{https://ieeexplore.ieee.org/}          % TODO: Sign Language paper
+\newcommand{\awardAurl}{}                                    % TODO: Best Paper Award (IATMSI)
+\newcommand{\awardBurl}{}                                    % TODO: Techno Kagaz
+\newcommand{\awardCurl}{}                                    % TODO: ResCon IIT Bombay
+\newcommand{\lnk}[1]{\href{#1}{\underline{Link}}}
+\newcommand{\me}{\textbf{\underline{Rishi Kewalya}}}         % highlights your name in author lists
+
+% Body text in Computer Modern Sans
+\renewcommand{\familydefault}{\sfdefault}
+
+% Footer: name + page x of y
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\footnotesize Rishi Kewalya -- CV \quad Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section headings: bold sans, full-width rule underneath
+\titleformat{\section}{
+  \vspace{-2pt}\sffamily\bfseries\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Sub-section headings (e.g. Conference / Workshop papers)
+\titleformat{\subsection}{\sffamily\bfseries\itshape\normalsize}{}{0em}{}
+\titlespacing*{\subsection}{0.12in}{4pt}{0pt}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+% Institution / Location  newline  Role / Date
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \small{#3} & \small{#4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+% "[ advised by Prof. X ]" and "Project: ..." lines
+\newcommand{\advisor}[1]{\par\vspace{5pt}\hspace*{1.2em}\small{[ advised by \textbf{#1} ]}\par\vspace{-2pt}}
+\newcommand{\project}[1]{\par\vspace{3pt}\hspace*{1.2em}\small{Project: \textit{#1}}\par\vspace{-2pt}}
+
+% Project title | tech stack
+\newcommand{\resumeProjectHeading}[1]{\vspace{-1pt}\item\small{#1}\vspace{-5pt}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.3in, itemsep=1pt, topsep=3pt, label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+\newcommand{\plainListStart}{\begin{itemize}[leftmargin=0.25in, itemsep=1pt, topsep=4pt, label=\textbullet]}
+\newcommand{\plainListEnd}{\end{itemize}\vspace{-4pt}}
+
+% Numbered publication lists: [C1], [W1], [P1] ...
+\newcommand{\pubListStart}[1]{\begin{enumerate}[leftmargin=0.45in, itemsep=2pt, topsep=3pt, label={[#1\arabic*]}]}
+\newcommand{\pubListEnd}{\end{enumerate}\vspace{-4pt}}
+\newcommand{\pub}[1]{\item\small{#1}}
+
+%-------------------------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\fontsize{26}{30}\selectfont Rishi Kewalya} \\ \vspace{4pt}
+  \small +91 9137171684 $|$
+  \href{mailto:rishikewalya@gmail.com}{\underline{rishikewalya@gmail.com}} $|$
+  \href{\linkedinurl}{\underline{linkedin.com/in/rishikewalya}} $|$
+  \href{\portfoliourl}{\underline{Portfolio}} $|$
+  \href{\scholarurl}{\underline{Google Scholar}}
+\end{center}
+\vspace{-6pt}
+
+%-----------RESEARCH INTERESTS-----------
+% TODO: adjust to the areas you are applying in
+\section{Research Interests}
+  \resumeSubHeadingListStart
+    \item \small{Language Model Pretraining \& Optimization, Efficient Sequence Models (Linear Attention, SSMs),
+    Knowledge Storage \& Compositional Generalization in LLMs, Multimodal Learning, Medical AI}
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Mumbai -- Thadomal Shahani Engineering College}{Mumbai, India}
+      {Bachelor of Engineering, Computer Engineering}{Dec. 2021 -- May 2025}
+      \resumeItemListStart
+        \resumeItem{\textbf{GPA}: 8.06/10.0}
+        \resumeItem{\textbf{Thesis}: \textit{CardioCare: AI for Cardiac Risk} \,--\, advised by Prof. Darakhshan Khan}
+        \resumeItem{\textbf{Relevant Coursework}: Machine Learning, Deep Learning, Natural Language Processing, Big Data,
+        Data Structures, Algorithms, Distributed Computing, Artificial Intelligence, Computer Architecture,
+        Data Warehousing and Mining}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+\small{\hspace*{0.12in}\textit{\me\ denotes the author; $^{*}$ denotes equal contribution.}}
+
+\subsection{Conference Papers}
+  \pubListStart{C}
+    % TODO: replace "et al." with the full author list in order
+    \pub{\me, et al.
+      ``Attention-Enhanced Prototypical Networks for Few-Shot Microaneurysm Detection in Diabetic Retinopathy Images.''
+      \textit{IEEE International Conference on IATMSI}, May 2025. \textbf{(Best Paper Award)} \lnk{\pubAurl}}
+    % TODO: full author list + conference name
+    \pub{\me, et al.
+      ``Enhancing Sign Language Interpretation with Multiheaded CNN, Hand Landmarks and Large Language Model (LLM).''
+      \textit{IEEE Conference}, Nov. 2024. \lnk{\pubBurl}}
+  \pubListEnd
+
+\subsection{Workshop Papers (Under Review / In Preparation)}
+% When a paper is accepted, change its status line to e.g. "\textit{CWR Workshop @ ICLR 2027}." and add \lnk{...}
+  \pubListStart{W}
+    % repo: answer-set-targets-let-models-list-facts
+    \pub{Sarah Pendhari, \me.
+      ``Answer-Set Targets Let Language Models List Stored Facts in Formats Learned Only on Other Entities.''
+      \textit{Under review at the Compositionality Without Rigidity (CWR) Workshop @ ICLR 2027}.}
+    % repo: linear-attention-ssm-recall-private
+    \pub{\me.
+      ``Query-Key Normalization in Linear RNNs: No Effect in GLA, a Recall-Versus-Reliability Trade-off in Mamba-2.''
+      \textit{In preparation}, workshop submission.}
+    % repo: muon-pretraining-bench   TODO: confirm author list
+    \pub{\me.
+      ``Where to Orthogonalize? Newton--Schulz Placement under Gradient Accumulation Mostly Changes Muon's Step Size.''
+      \textit{In preparation}, ICLR 2027 workshop submission.}
+    % repo: llm-compress   TODO: confirm author list
+    \pub{\me.
+      ``A Small Base Language Model Overtakes a Primed Context-Mixing Compressor Within 1,000 Training Steps.''
+      \textit{In preparation}, workshop submission.}
+    % repo: ft-predict   TODO: PAPER.md lists Vuk Rosić as author — confirm the author list and your position
+    \pub{Vuk Rosi\'c, \me.
+      ``The Training Recipe Already Predicts Fine-Tuning: Evidence from 96 Small Language Model Checkpoints.''
+      \textit{In preparation}, workshop submission.}
+    % repo: module-reset   TODO: not cloned locally — fill in title and authors
+    \pub{\me.
+      ``Module Reset (title TBD).''
+      \textit{In preparation}, workshop submission.}
+  \pubListEnd
+
+% Main-conference submissions under review (uncomment when you have one):
+% \subsection{Conference Papers (Under Review)}
+%   \pubListStart{P}
+%     \pub{\me, Co-Author. ``Paper Title.'' \textit{Under review at ICML 2027}.}
+%   \pubListEnd
+
+%-----------RESEARCH EXPERIENCE-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Indian Institute of Technology (BHU), Varanasi}{Varanasi, India}
+      {Research Intern (Remote)}{Jan. 2025 -- July 2025}
+      \advisor{Prof. Sanjay Kumar Singh}
+      \project{Uni-Sign Language Model for Machine Translation}
+      \resumeItemListStart
+        \resumeItem{Reproduced and extended the \textbf{Uni-Sign research architecture} on the Chinese Sign Language News
+        dataset (436+ video sequences), achieving \textbf{$<$2\% deviation from published benchmark accuracy}, validating
+        experimental reproducibility and implementation fidelity.}
+        \resumeItem{Implemented mixed-precision training with \textbf{PyTorch}, achieving \textbf{48.9\% faster training}
+        and \textbf{27.3\% faster inference} without compromising model performance.}
+        \resumeItem{Designed and conducted \textbf{15+ controlled experiments} on architectural variations, batch scaling
+        strategies, and learning rate scheduling; performed ablation studies to quantify the contribution of model
+        components, improving F1-score by \textbf{6.97\% over baseline}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {University of Mumbai}{Mumbai, India}
+      {Research Intern -- Final Year Thesis}{Jun. 2024 -- May 2025}
+      \advisor{Prof. Darakhshan Khan}
+      \project{CardioCare: AI for Cardiac Risk}
+      \resumeItemListStart
+        \resumeItem{Built a multimodal cardiac diagnosis assistant using \textbf{RAG on patient records} for information
+        retrieval \textbf{+ ECG + medical text}, achieving \textbf{76.8\% EM and 0.83 F1}, outperforming GPT-3.5 by
+        \textbf{15\%} on clinical benchmarks.}
+        \resumeItem{Fine-tuned an \textbf{LSTM arrhythmia classifier (48 MIT-BIH classes)} with chain-of-thought prompting,
+        reaching \textbf{0.875 AUC}, working in a \textbf{4-member team} from model design to validation.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROFESSIONAL EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {ICICI Bank}{Mumbai, India}
+      {Data Scientist -- Data \& Intelligence Platform}{Aug. 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Fine-tuned and optimized \textbf{20+ PL/SQL} scripts supporting AML and Risk processes, processing
+        \textbf{300K+ records monthly}, and implemented \textbf{30+ Change Requests (CRs)} by translating complex Business
+        Requirement Specifications into scalable logic enhancements; reduced query execution time by \textbf{41.7\%}.}
+        \resumeItem{Designed and deployed validation and reconciliation frameworks across \textbf{13+ regulatory reporting
+        modules}, proactively identifying data inconsistencies pre-production, reducing post-release defects by
+        \textbf{$\sim$35\%}, and accelerating UAT turnaround time by \textbf{32.3\%}.}
+        \resumeItem{Developed \textbf{5+ Python} automation scripts integrated with PL/SQL workflows to automate data
+        validation and reconciliation, reducing manual intervention and streamlining repetitive operational processes.}
+        \resumeItem{Built \textbf{10+ PySpark} data processing workflows on \textbf{Azure Databricks}, automating complex
+        transformations and collaborating with the \textbf{Cloud Data Platform team} to enable scalable data pipelines.}
+        \resumeItem{Analyzed \textbf{5+} digital personal loan customer journeys using \textbf{Adobe Analytics}, modeling
+        multi-stage funnel drop-offs and behavioral trends with the \textbf{Adobe Analytics team}, delivering data-driven
+        insights that enhanced stakeholder decision-making and improved analytical visibility.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Academic Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{MotionScript: Sign Language to Voice Converter} $|$
+      \textit{TensorFlow, OpenCV, CNN, Flan-T5, gTTS}}
+      \resumeItemListStart
+        \resumeItem{Designed and benchmarked \textbf{4 CNN-based architectures} (including fine-tuned VGG16) on a custom
+        dataset of \textbf{36,000+} segmented sign images (A--Z, 0--9; 1,015+ samples/class), applying normalization, noise
+        reduction, and cross-validation; achieved \textbf{99.63\%} test accuracy.}
+        \resumeItem{Integrated a pretrained \textbf{Flan-T5 LLM} for semantic sequence refinement and deployed a real-time
+        inference pipeline with speech synthesis (gTTS), optimizing end-to-end latency for live sign-to-voice conversion;
+        led a team of \textbf{4}. Published as [C2].}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------AWARDS-----------
+\section{Awards \& Honors}
+  \plainListStart
+    \resumeItem{\textbf{Best Paper Award} -- IEEE IATMSI 2025, for paper presentation on Diabetic Retinopathy [C1].
+      \lnk{\awardAurl}}
+    \resumeItem{\textbf{2nd Runner-Up}, Techno Kagaz 2024 -- SAKEC research paper competition among \textbf{50+}
+      participants. \lnk{\awardBurl}}
+    \resumeItem{\textbf{3rd Position}, ResCon 2024, IIT Bombay -- research presentation competition among
+      \textbf{100+} participants. \lnk{\awardCurl}}
+  \plainListEnd
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+  \resumeSubHeadingListStart
+    \item \small{
+      \textbf{Programming Languages}: Python, PySpark, C++, Bash/Shell Scripting \\[2pt]
+      \textbf{Tools and Frameworks}: PyTorch, NumPy, Pandas, SciPy, OpenCV, Keras, Git, Linux, SQL/PL-SQL \\[2pt]
+      \textbf{AI Tech Stack}: NLP, LLMs, VLMs, RAG, Fine-tuning, Multi-modal, Image/Video Generation
+    }
+  \resumeSubHeadingListEnd
+
+%-----------OPTIONAL SECTIONS (uncomment as needed)-----------
+% \section{Talks \& Presentations}
+%   \plainListStart
+%     \resumeItem{Talk title, Venue, Month Year.}
+%   \plainListEnd
+%
+% \section{Academic Service}
+%   \plainListStart
+%     \resumeItem{Reviewer, Workshop/Conference Name 20XX.}
+%   \plainListEnd
+%
+% \section{Teaching \& Mentoring}
+%   \plainListStart
+%     \resumeItem{Teaching Assistant, Course Name, Semester Year.}
+%   \plainListEnd
+
+\end{document}

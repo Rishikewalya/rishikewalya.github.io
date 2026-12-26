@@ -4,196 +4,108 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+# Hidden for now: /cv/ and /resume are not built. Delete this line to publish the page again.
+published: false
 ---
+
+<!-- PDF built from files/cv_source/resume_1page.tex (re-export from Overleaf and overwrite to update) -->
+[Download résumé (PDF)](/files/Rishi_Kewalya_Resume.pdf)
+
+***
+
+# Research interests
+
+Language model pretraining and optimization · Efficient sequence models (linear attention, state-space models) · Knowledge storage and compositional generalization in LLMs · Multimodal learning · Medical AI
 
 ***
 
 # Education
 
-**Massachusetts Institute of Technology**, PhD in Biological Engineering (Jan 2019)    
-_Mining the human microbiome for clinical insight_; [thesis](https://www.dropbox.com/s/elvp8qzrz3zsjyx/duvallet_thesis_final.pdf?dl=0), [defense](https://www.dropbox.com/s/j4b11wa8a4r42j8/2019-01-11.defense.pdf?dl=0)
+**University of Mumbai – Thadomal Shahani Engineering College**, Mumbai, India  
+Bachelor of Engineering in Computer Engineering (Dec. 2021 – May 2025), GPA 8.06/10.0  
+*Thesis:* CardioCare: AI for Cardiac Risk, advised by Prof. Darakhshan Khan
 
-**Columbia University**, B.S. in Biomedical Engineering (2013)   
-
-James Bowie High School, Austin, TX (2009)
-
-***
-
-# Research experience
-
-**Alm lab**, Massachusetts Institute of Technology (2014-2019)   
-*Under the direction of Eric Alm*
-
-I did my PhD in [Eric Alm's lab](http://almlab.mit.edu/) at MIT.
-You can learn more about my research interests on our [lab website](http://almlab.mit.edu/claire_duvallet.html) and on my [publications](/publications/) and [research](/research/) pages.
-You can download my [thesis](https://www.dropbox.com/s/elvp8qzrz3zsjyx/duvallet_thesis_final.pdf?dl=0) and [defense slides](https://www.dropbox.com/s/j4b11wa8a4r42j8/2019-01-11.defense.pdf?dl=0), and also view them on my [github](https://github.com/cduvallet/phd-thesis).
-
-**Molecular and Microscale Bioengineering Laboratory**, Columbia University (2011-2013)
-*Under the direction of Samuel K. Sia*
-
-I was an undergraduate research assistant in [Sam Sia](http://bme.columbia.edu/samuel-k-sia)'s lab for two years at Columbia.
-There, I worked on developing a point-of-care microfluidic device to diagnose multi-drug resistant tuberculosis.
-I primarily focused on the DNA amplification and detection modules, optimizing primers and reaction conditions off-chip.
-
-**Laboratoire de Biochimie**, Ecole Polytechnique (Summer 2012)   
-*Under the direction of Cedric Norais*
-
-I was an international undergraduate research intern at Ecole Polytechnique the summer before my senior year.
-There, I worked with Cedric Norais to study the acquired-immunity CRISPR system in E. coli.
+*Relevant coursework:* Machine Learning, Deep Learning, Natural Language Processing, Big Data, Data Structures, Algorithms, Distributed Computing, Artificial Intelligence, Computer Architecture, Data Warehousing and Mining
 
 ***
 
 # Publications
 
-See [publications](/publications/) page.
+## Conference papers
+
+**[C1]** **Rishi Kewalya**, et al. "Attention-Enhanced Prototypical Networks for Few-Shot Microaneurysm Detection in Diabetic Retinopathy Images." *IEEE IATMSI*, May 2025. **Best Paper Award.**
+
+**[C2]** **Rishi Kewalya**, et al. "Enhancing Sign Language Interpretation with Multiheaded CNN, Hand Landmarks and Large Language Model (LLM)." *IEEE*, Nov. 2024.
+
+## Workshop papers (under review / in preparation)
+
+**[W1]** Sarah Pendhari, **Rishi Kewalya**. "Answer-Set Targets Let Language Models List Stored Facts in Formats Learned Only on Other Entities." *Under review at the Compositionality Without Rigidity (CWR) Workshop @ ICLR 2027.*
+
+**[W2]** **Rishi Kewalya**. "Query-Key Normalization in Linear RNNs: No Effect in GLA, a Recall-Versus-Reliability Trade-off in Mamba-2." *In preparation.*
+
+**[W3]** **Rishi Kewalya**. "Where to Orthogonalize? Newton–Schulz Placement under Gradient Accumulation Mostly Changes Muon's Step Size." *In preparation.*
+
+**[W4]** **Rishi Kewalya**. "A Small Base Language Model Overtakes a Primed Context-Mixing Compressor Within 1,000 Training Steps." *In preparation.*
+
+<!-- TODO: add once the author list is confirmed
+**[W5]** Vuk Rosić, **Rishi Kewalya**. "The Training Recipe Already Predicts Fine-Tuning: Evidence from 96 Small Language Model Checkpoints." *In preparation.*
+**[W6]** module-reset paper (title TBD)
+-->
 
 ***
 
-# Presentations
+# Research experience
 
-## Oral presentations
+**Indian Institute of Technology (BHU), Varanasi**, Research Intern, remote (Jan. 2025 – Jul. 2025)  
+*Advised by Prof. Sanjay Kumar Singh* · Project: Uni-Sign Language Model for Machine Translation
 
-Aug. 2019 - "24-hour multi-omics analysis of residential sewage reflects human activity and informs public health." American Chemical Society National Meeting. Wastewater-Based Epidemiology: Opportunities, Challenges & Applications to Public Health & Safety.
+- Reproduced and extended the Uni-Sign architecture on the Chinese Sign Language News dataset (436+ video sequences), staying within 2% of the published benchmark accuracy.
+- Added mixed-precision training in PyTorch: 48.9% faster training and 27.3% faster inference with no loss in model performance.
+- Ran 15+ controlled experiments and ablations on architecture, batch scaling and learning-rate schedules, improving F1 by 6.97% over the baseline.
 
-Apr. 2019 - "Intro to microbiome data visualization." Cornell University 2019 Microbiome Hackathon: [Microbiome Hack](http://microbiomehack.org). Slides: [cduvallet.github.io/mbiome-data-viz/](https://cduvallet.github.io/mbiome-data-viz/)
+**University of Mumbai**, Research Intern, final-year thesis (Jun. 2024 – May 2025)  
+*Advised by Prof. Darakhshan Khan* · Project: CardioCare: AI for Cardiac Risk
 
-Feb. 2019 - "Tips, tricks, and philosophies on computational work." Alm lab summit. Slides: [cduvallet.github.io/phdchat-philosophies/](https://cduvallet.github.io/phdchat-philosophies/)
-
-Nov. 2018 - "Framework for rational donor selection in fecal microbiota transplant clinical trials." [International Conference on Microbiome Engineering](https://www.aiche.org/sbe/conferences/microbiome-engineering/2018).
-
-May 2018 - "Distribution-based methods to increase power and reduce redundancy in microbiome data." Teaching and Developing QIIME 2 Workshop. ([abstract](https://docs.google.com/document/d/1AJS6E6zKC3vB87L6lE3jkbEnqKKbmAUklx2LNP5xn0k/edit?disco=AAAAB30XTS8&ts=5ae86df5#heading=h.nu9k79xrnqy2))
-
-Mar. 2018 - "Meta-analysis to identify consistent disease-associated microbiome shifts." [MIT-Harvard Microbiome Symposium](https://microbiome2018.wordpress.com/).
-
-Feb. 2018 - "Aspiration changes relationships in the aerodigestive microbiome." [Bioengineering and Toxicology Seminar](https://be.mit.edu/news-events/bats)   
-
-Oct. 2017 - "Meta-analysis to identify consistent disease-associated microbiome shifts." [MIT Department of Biological Engineering Retreat](http://be-retreat.mit.edu/).
-
-Oct. 2016 - "The human gut microbiome in health and disease." [Bioengineering and Toxicology Seminar](https://be.mit.edu/news-events/bats)   
-
-## Poster presentations
-
-Mar. 2018 - "Meta-analysis to identify consistent disease-specific and shared responses." [MIT-Harvard Microbiome Symposium](https://microbiome2018.wordpress.com/). [pdf](/files/2018-03-21.symposium_poster.pdf)
-
-Mar. 2018 - "Meta-analysis of gut microbiome studies identifies disease-specific and shared responses." [Women in Data Science Cambridge](https://www.widscambridge.org/). [pdf](/files/2017-10-10.be_retreat_poster.pdf)
-
-Jan. 2018 - "Meta-analysis of gut microbiome studies identifies disease-specific and shared responses." [Pacific Symposium on Biocomputing](https://psb.stanford.edu/). [pdf](/files/2017-10-10.be_retreat_poster.pdf)
-
-Feb. 2016 - "Empirical signatures of compositional stability in the gut microbiome." Statistical and Algorithmic Challenges in Microbiome Data Analysis Workshop, MIT Center for Informatics and Therapeutics and The Simons Center for Data Analysis. [pdf](/files/2016-02-25.predictingOTUs.scda_workshop_poster.pdf)
+- Built a multimodal cardiac diagnosis assistant combining retrieval-augmented generation over patient records, ECG signals and medical text: 76.8% exact match and 0.83 F1, 15% better than GPT-3.5 on clinical benchmarks.
+- Fine-tuned an LSTM arrhythmia classifier (48 MIT-BIH classes) with chain-of-thought prompting, reaching 0.875 AUC, as part of a 4-member team.
 
 ***
 
-# Teaching
+# Professional experience
 
-## Academic
+**ICICI Bank**, Data Scientist, Data & Intelligence Platform, Mumbai (Aug. 2025 – present)
 
-**20.106 Systems Microbiology, Teaching assistant**   
-*Massachusetts Institute of Technology*, Cambridge, Massachusetts (Fall 2015)
-
-I was a TA for seven advanced undergraduate students in a new course on the human microbiome, emerging disease, phylogenetics, and host-microbe interactions.
-I developed problem sets and guided lecture content for a module on processing and analyzing 16S data, and facilitated and participated in paper discussions on various topics in zoonotic disease, viral communities, host immune responses, and the human microbiome.
-
-**UP Biomedical Equipment Technology Department, Lecturer**   
-*Engineering World Health and University of Puthisastra*, Phnom Penh, Cambodia (2013-2014)
-
-During my Luce Year, I worked as a lecturer for [Engineering World Health](ewh.org) at the [University of Puthisastra](http://www.puthisastra.edu.kh/).
-I developed curricula for anatomy and physiology, troubleshooting skills, and math in the new Associate Bachelor's program in Biomedical Equipment Technology.
-I prepared and delivered lectures, exams, assignments, in-class activities, and demos for two classes of 12-18 Cambodian students and technicians (in English, with a translator).
-I also managed Cambodian student-teaching staff during my main supervisor's absence and supported foreign and local teaching staff.
-
-**The Art of Engineering, Teaching assistant**    
-*Columbia University*, New York, NY (2012-2013)
-
-My senior year at Columbia, I TAed the intro to engineering course for first year undergrads.
-I assisted the students in designing and building a vital-signs monitoring device, guiding them through the engineering design process and teaching concepts in MATLAB and circuitry required for projects.
-I also mentored and advised students on general biomedical engineering and college-related questions.
+- Optimized 20+ PL/SQL scripts for anti-money-laundering and risk processes (300K+ records a month) and delivered 30+ change requests, cutting query time by 41.7%.
+- Built validation and reconciliation frameworks across 13+ regulatory reporting modules, reducing post-release defects by about 35% and speeding up user acceptance testing by 32.3%.
+- Wrote 5+ Python automation scripts for data validation and reconciliation alongside PL/SQL workflows.
+- Built 10+ PySpark data pipelines on Azure Databricks with the Cloud Data Platform team.
+- Analyzed 5+ digital personal-loan customer journeys in Adobe Analytics, modeling funnel drop-offs to inform stakeholder decisions.
 
 ***
 
-# Leadership and service
+# Projects
 
-## Academic and Professional
+**MotionScript: Sign Language to Voice Converter** · TensorFlow, OpenCV, CNNs, Flan-T5, gTTS
 
-[**MIT Microbiome Club**](http://microbiome.mit.edu/get-involved/#club), *co-Founder*, *President* (2015-2016), *Executive board member* (2016-2018)
-
-**MIT-Harvard Microbiome Symposium**, *co-founder and Organizing committee* ([2016](https://microbiome2016.wordpress.com/) and [2017](https://microbiome2017.wordpress.com/))
-
-[**MIT Biotech Group**](http://biotech.mit.edu/), *Beyond the Bench Initiative board member* (2017-2018)
-
-## Departmental and MIT
-
-**Graduate Student Council Diversity and Inclusion Subcommittee**, *Vice Chair and Department and Classroom Inclusion co-coordinator* (2017-2019)    
-
-In this role, I coordinated and oversaw semesterly conduit assemblies, which bring together diversity representatives from all MIT departments.
-
-[**BE Graduate Student Board**](http://begradboard.mit.edu/), *Diversity Chair* (2015-2018)    
-
-As Diversity Chair, I co-started the [BE Application Assistance Program](http://be.mit.edu/academic-programs/prospective-graduate/beaap), co-wrote the [BE Departmental Values Statement](http://be.mit.edu/about/department-values-statement), and spearheaded the 2016 BE Diversity Climate Survey, which has informed diversity-related efforts since.
-
-[**BE Resources for Easing Friction and Stress**](http://berefs.com/), *BE Ref* (2016-2019)    
-
-**Biological Engineering Department Visiting Committee**, *Graduate student representative* (2018)
-
-**Graduate Student Advisory Group for Engineering (GradSAGE)**, Advisory group to the Dean of the School of Engineering, *Advisor/advisee relations subcommittee* (2017-2019)
-
-## Mentorship
-
-[**Insight Health Data Science Fellows**](https://www.insighthealthdata.com/), Supervised two data science fellows (Sep-Oct 2019).
-
-[**MIT SuperUROP Program**](https://superurop.mit.edu/), Microbiome superUROP mentor (2016-2017). Supervised one undergraduate researcher.
-
-## Outreach
-
-[**Science Club for Girls**](http://www.scienceclubforgirls.org/) [Young leaders in STEM program](http://www.scienceclubforgirls.org/teen-programs-overview) (Summer 2016 and 2017). Developed and taught three-day course on microbiology and the human microbiome.
-
-[**Mr. John Bartucz**](http://www.bartucz.com/mrbartucz/2017-speakers/)'s computer science class (2017). Introduction to my career path and research.
-
-[**MIT SPLASH**](https://esp.mit.edu/learn/Splash/index.html) (2015). "Microbiome 101: What's in your poop?"
-
-[**E3: Empowering, Encouraging, and Eliminating Barriers for Women in STEM**](http://e3mentoringprogram.wixsite.com/home) (2015). Mentor and guest presenter.
-
-## Reviewer
-
-I serve as a peer-reviewer in my field. A subset of my peer reviews can be found on my [Publons profile](https://publons.com/researcher/3183036/claire-duvallet/).
-
-[**MIT IDEAS Global Challenge**](https://studentlife.mit.edu/ideas), *Reviewer* (2015-2018)    
-
-[**MIT Summer Research Program (MSRP)**](https://odge.mit.edu/undergraduate/msrp/), *Reviewer* (2018)    
-
-[**MIT Committed to Caring**](https://odge.mit.edu/community/committed-to-caring-c2c/), *Reviewer* (2017)   
-
-## Extracurriculars
-
-[**ESL Program for MIT Service Employees**](http://hrweb.mit.edu/esl), *GED Math tutor* (2015-2018)
-
-[**MIT Women's Ultimate Frisbee Team**](http://scripts.mit.edu/~womens-ult/), *B-team captain* (2015-2016), *member* (2014-2018)
-
-[**MIT Interfaith Dialogue Program**](http://addir.mit.edu/), *Addir fellow* (2017-2018)
+- Benchmarked 4 CNN architectures (including fine-tuned VGG16) on a custom dataset of 36,000+ sign images (A–Z, 0–9), reaching 99.63% test accuracy.
+- Added a Flan-T5 language model to refine the recognized sequence and a real-time speech-synthesis pipeline for live sign-to-voice conversion. Led a team of 4.
 
 ***
 
-# Fellowships and Awards
+# Awards and honors
 
-## Fellowships
+**Best Paper Award**, IEEE IATMSI 2025, for the diabetic retinopathy paper [C1]
 
-**Siebel Foundation Scholarship**, *Class of 2019 Scholar*
+**2nd Runner-Up**, Techno Kagaz 2024, SAKEC research paper competition (50+ participants)
 
-**National Defense Science and Engineering Graduate (NDSEG) Fellowship**, *Awardee* (2015-2018)
+**3rd Position**, ResCon 2024, IIT Bombay research presentation competition (100+ participants)
 
-**Henry Luce Foundation**, *Luce Scholar* (2013-2014)
+***
 
-**National Science Foundation Graduate Research Fellowship**, *Honorable Mention* (2015)
+# Skills
 
-## Awards
+**Programming:** Python, PySpark, C++, Bash
 
-[PSB](http://psb.stanford.edu/) [Award for Rigorous Secondary Data Analysis](http://researchparasite.com/), Junior Research Parasite (2019)
+**Tools and frameworks:** PyTorch, NumPy, Pandas, SciPy, OpenCV, Keras, Git, Linux, SQL/PL-SQL
 
-[MIT Graduate Women of Excellence](https://odge.mit.edu/community/women/celebratewomen/) (2017), [pdf](/files/2017-04-24.GWOE_Duvallet_Claire.pdf)
-
-Salutatorian, Columbia University Fu Foundation School of Engineering and Applied Science	(2013)
-
-Richard Skalak [Award in Biomedical Engineering](http://bme.columbia.edu/student-activities-community-and-awards) and Robert E. and Claire S. Reiss [Prize in Biomedical Engineering](http://bme.columbia.edu/student-activities-community-and-awards), Columbia University (2013)
-
-[King's Crown Bronze Leadership Award](https://www.cc-seas.columbia.edu/awards), Columbia University (2012)
-
-Tau Beta Pi, The Engineering Honor Society (2012)
+**AI:** NLP, LLMs, vision-language models, RAG, fine-tuning, multimodal models, image and video generation

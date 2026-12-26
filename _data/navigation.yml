@@ -9,5 +9,6 @@ main:
   - title: "Projects"
     url: /myart/
 
-  - title: "CV"
-    url: /files/Resume.pdf
+  # CV hidden for now. Uncomment the two lines below to show it again.
+  # - title: "CV"
+  #   url: /files/Rishi_Kewalya_Resume.pdf
