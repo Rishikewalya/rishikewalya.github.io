@@ -33,13 +33,13 @@ Bachelor of Engineering in Computer Engineering (Dec. 2021 – May 2025), GPA 8.
 
 ## Conference papers
 
-**[C1]** **Rishi Kewalya**, et al. "Attention-Enhanced Prototypical Networks for Few-Shot Microaneurysm Detection in Diabetic Retinopathy Images." *IEEE IATMSI*, May 2025. **Best Paper Award.**
+**[C1]** Sarah Pendhari, **Rishi Kewalya**, Farhan Rizvi, Mohd Salique Khan, Nazneen Pendhari. "Attention-Enhanced Prototypical Networks for Few-Shot Microaneurysm Detection in Diabetic Retinopathy Images." *IEEE IATMSI 2025*, Gwalior, India. **Best Paper Award.**
 
-**[C2]** **Rishi Kewalya**, et al. "Enhancing Sign Language Interpretation with Multiheaded CNN, Hand Landmarks and Large Language Model (LLM)." *IEEE*, Nov. 2024.
+**[C2]** Chaitanya Kakade, Nidhi Kadam, Vishal Kaira, **Rishi Kewalya**. "Enhancing Sign Language Interpretation with Multiheaded CNN, Hand Landmarks and Large Language Model (LLM)." *IEEE FMLDS 2024*, Sydney, Australia.
 
-## Workshop papers (under review / in preparation)
+## Workshop papers (in preparation)
 
-**[W1]** Sarah Pendhari, **Rishi Kewalya**. "Answer-Set Targets Let Language Models List Stored Facts in Formats Learned Only on Other Entities." *Under review at the Compositionality Without Rigidity (CWR) Workshop @ ICLR 2027.*
+**[W1]** Sarah Pendhari, **Rishi Kewalya**. "Answer-Set Targets Let Language Models List Stored Facts in Formats Learned Only on Other Entities." *In preparation.*
 
 **[W2]** **Rishi Kewalya**. "Query-Key Normalization in Linear RNNs: No Effect in GLA, a Recall-Versus-Reliability Trade-off in Mamba-2." *In preparation.*
 
