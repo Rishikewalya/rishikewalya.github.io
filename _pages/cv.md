@@ -4,8 +4,8 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
-# /cv/ and /resume open the PDF directly. Delete this line to show the page below instead.
-redirect_to: /files/Rishi_Kewalya_Resume.pdf
+# Hidden for now: /cv/ and /resume are not built. Delete this line to publish the page again.
+published: false
 ---
 
 <!-- PDF built from files/cv_source/resume_1page.tex (re-export from Overleaf and overwrite to update) -->
