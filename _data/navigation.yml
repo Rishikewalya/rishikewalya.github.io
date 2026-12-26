@@ -7,7 +7,7 @@ main:
     url: /blog/
 
   - title: "Projects"
-    url: /myart/
+    url: /projects/
 
   # CV hidden for now. Uncomment the two lines below to show it again.
   # - title: "CV"
