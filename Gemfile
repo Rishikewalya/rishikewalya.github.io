@@ -25,3 +25,14 @@ group :jekyll_plugins do
   gem 'jekyll-sitemap'
 end
 gem "webrick", "~> 1.7"
+
+# Standard libraries no longer bundled with Ruby 3.4+/4.0 (needed for local `jekyll serve`)
+gem "logger"
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "ostruct"
+gem "observer"
+gem "benchmark"
+gem "drb"
+gem "mutex_m"
